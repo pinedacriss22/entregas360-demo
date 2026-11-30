@@ -1,0 +1,36 @@
+/* PWA: conserva el diseño de escritorio y añade navegación móvil. */
+[data-e360-install][hidden] { display:none!important; }
+.e360-menu-toggle,.e360-bottom-nav{display:none;}
+.e360-install-button{display:inline-flex;align-items:center;gap:6px;background:#e8f5ed;color:#145c3b;border:1px solid #b9d9c5;border-radius:9px;padding:9px 12px;font-size:14px;font-family:inherit;font-weight:600;cursor:pointer;white-space:nowrap;}
+.e360-install-button svg{width:18px;height:18px;}
+.e360-install-panel{margin:16px 5%;padding:16px 20px;display:flex;align-items:center;gap:14px;background:white;border:1px solid #dce5df;border-radius:16px;}
+.e360-install-panel img{border-radius:12px;flex:none;}
+.e360-install-copy{flex:1;min-width:0;}.e360-install-copy strong{display:block;color:#145c3b;font-size:16px;}.e360-install-copy p{color:#64748b;font-size:13px;margin-top:4px;line-height:1.5;}
+.e360-install-panel .btn{flex:none;}
+.e360-install-dialog{margin:auto;max-width:min(420px,calc(100% - 32px));padding:24px;border:1px solid #dce5df;border-radius:18px;color:#18352a;background:#fff;box-shadow:0 12px 40px #0003;}
+.e360-install-dialog::backdrop{background:#102b20a0;}.e360-install-dialog p{line-height:1.6;margin:14px 0 20px;}
+@media(max-width:768px){
+ body.e360-pwa-ready{padding-bottom:calc(70px + env(safe-area-inset-bottom,0px));}
+ html{scroll-padding-top:88px;}
+ header.e360-pwa-header{position:sticky;top:0;display:flex;flex-direction:row;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:12px 4%;gap:10px;}
+ .e360-pwa-header .logo{font-size:25px;}
+ .e360-menu-toggle{display:inline-flex;align-items:center;gap:5px;padding:9px;background:white;border:1px solid #dce5df;border-radius:9px;color:#145c3b;font-family:inherit;font-weight:600;cursor:pointer;}
+ header.e360-pwa-header>nav{display:none;flex-basis:100%;width:100%;justify-content:flex-start;gap:6px;}
+ header.e360-pwa-header.e360-nav-open>nav{display:flex;}
+ header.e360-pwa-header>nav>a{padding:10px 9px;}
+ header.e360-pwa-header #opciones-usuario{right:auto!important;left:0;width:min(250px,85vw)!important;}
+ .e360-bottom-nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;position:fixed;bottom:0;left:0;right:0;z-index:110;background:#fff;border-top:1px solid #dce5df;box-shadow:0 -3px 20px #18352a0c;padding:5px 3px calc(5px + env(safe-area-inset-bottom,0px));}
+ .e360-bottom-nav a{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3px;min-height:54px;padding:4px 0;color:#52675a;font-size:10px;line-height:1.2;text-decoration:none;font-weight:600;border-radius:9px;}
+ .e360-bottom-nav a[aria-current=page]{background:#e8f5ed;color:#126b43;}
+ .e360-bottom-nav svg{width:23px;height:23px;}
+ .e360-install-panel{margin:12px 4%;padding:12px;flex-wrap:wrap;gap:10px;}.e360-install-panel .btn{width:100%;}
+ input:not([type=checkbox]):not([type=radio]),select,textarea{font-size:16px;}
+ .hero h1{font-size:clamp(28px,8vw,38px);}
+ #productos .tarjeta{min-width:0;overflow-wrap:anywhere;}
+ #productos .tarjeta .btn{padding:10px 5px;font-size:12px;}
+}
+@media(max-width:768px){
+ header.e360-pwa-header #menu-usuario{flex-basis:100%;}
+ header.e360-pwa-header #opciones-usuario{position:static!important;max-width:100%;margin-top:8px;}
+ .e360-pwa-header.e360-nav-open>nav{max-height:65vh;overflow-y:auto;}
+}

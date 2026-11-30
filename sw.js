@@ -1,0 +1,71 @@
+/* Entregas360 PWA: solo recursos estáticos propios. */
+const CACHE = 'e360-pwa-static-v1';
+const SCOPE = self.registration.scope;
+const FILES = [
+  "./",
+  "alertas.js",
+  "alertas.js?v=2",
+  "demo-api.js",
+  "demo-api.js?v=4",
+  "direcciones.js",
+  "direcciones.js?v=4",
+  "icons/apple-touch-icon.png",
+  "icons/icon-192.png",
+  "icons/icon-512.png",
+  "icons/maskable-512.png",
+  "images/business.jpg",
+  "images/comercio-1.jpg",
+  "images/comercio-2.jpg",
+  "images/comercio-3.jpg",
+  "images/express.jpg",
+  "images/market.jpg",
+  "images/producto-1.jpg",
+  "images/producto-2.jpg",
+  "images/producto-3.jpg",
+  "images/producto-4.jpg",
+  "images/producto-5.jpg",
+  "images/producto-6.jpg",
+  "index.html",
+  "manifest.json",
+  "pages/business.html",
+  "pages/direcciones.html",
+  "pages/express.html",
+  "pages/login.html",
+  "pages/market.html",
+  "pages/pagos.html",
+  "pages/pedidos.html",
+  "pages/perfil.html",
+  "pages/rastreo.html",
+  "pages/registro.html",
+  "pages/seguridad.html",
+  "pwa.css",
+  "pwa.css?v=1",
+  "pwa.js",
+  "pwa.js?v=1",
+  "sesion.js",
+  "sesion.js?v=4",
+  "styles.css"
+];
+const allowed = new Set(FILES.map(p => new URL(p,SCOPE).pathname));
+self.addEventListener('install', event => {
+  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES.map(p => new Request(new URL(p,SCOPE),{cache:'reload'})))));
+});
+self.addEventListener('activate', event => {
+  event.waitUntil((async()=>{for(const key of await caches.keys())if(key.startsWith('e360-pwa-static-') && key!==CACHE)await caches.delete(key);await self.clients.claim();})());
+});
+self.addEventListener('fetch', event => {
+  const req=event.request, u=new URL(req.url);
+  if(req.method!=='GET'||u.origin!==self.location.origin||!allowed.has(u.pathname))return;
+  event.respondWith((async()=>{
+    const cache=await caches.open(CACHE);
+    try {
+      const res=await fetch(req,{cache:'no-cache'});
+      if(res.ok && res.type==='basic' && !res.redirected){try{await cache.put(new Request(u.origin+u.pathname+u.search),res.clone());}catch{}}
+      return res;
+    }catch{
+      const saved=await cache.match(req,{ignoreSearch:true});
+      if(saved)return saved;
+      return new Response('Sin conexión. Abre Entregas360 con Internet para actualizar sus archivos.',{status:503,headers:{'Content-Type':'text/plain; charset=utf-8'}});
+    }
+  })());
+});
