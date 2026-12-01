@@ -1,5 +1,5 @@
 /* Entregas360 PWA: solo recursos estáticos propios. */
-const CACHE = 'e360-pwa-static-v8';
+const CACHE = 'e360-pwa-static-v9';
 const SCOPE = self.registration.scope;
 const FILES = [
   "./",
@@ -7,6 +7,11 @@ const FILES = [
   "alertas.js?v=2",
   "demo-api.js",
   "demo-api.js?v=8",
+  "demo-api.js?v=9",
+  "delivery.js",
+  "delivery.js?v=9",
+  "delivery.css",
+  "delivery.css?v=9",
   "auth-ui.js?v=8",
   "direcciones.js",
   "direcciones.js?v=8",
