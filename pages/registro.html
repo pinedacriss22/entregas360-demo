@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Entregas360 | Registro</title>
     <link rel="stylesheet" href="../styles.css">
-<script src="../demo-api.js?v=4"></script>
+<script src="../demo-api.js?v=6"></script>
 <style>.e360-photo{width:100%;height:155px;object-fit:cover;border-radius:12px;margin-bottom:12px}.e360-placeholder{height:155px;background:#e6f1e9;color:#176344;display:grid;place-items:center;border-radius:12px;margin-bottom:12px;font-size:38px}.e360-summary{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}.e360-summary>div{flex:1;min-width:130px;background:white;border:1px solid #dce7df;padding:18px;border-radius:14px}.e360-summary strong{display:block;font-size:24px;color:#087c4e}.e360-tools{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0}.e360-tools input,.e360-tools select{padding:12px;border:1px solid #bdcec3;border-radius:8px;max-width:100%}.e360-status{font-weight:600;color:#087c4e}.e360-card{margin:14px 0;text-align:left}.e360-card .btn{margin:8px 8px 0 0;display:inline-block}header nav{flex-wrap:wrap;gap:12px} @media(max-width:800px){header{flex-wrap:wrap;gap:12px}header nav{justify-content:flex-start}} </style>
 <link rel="manifest" href="../manifest.json?v=2">
 <meta name="theme-color" content="#145c3b">
@@ -14,8 +14,8 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="apple-touch-icon" href="../icons/apple-touch-icon.png?v=2">
 <link rel="icon" type="image/png" href="../icono.png?v=2">
-<link rel="stylesheet" href="../pwa.css?v=2">
-<script defer src="../pwa.js?v=1"></script>
+<link rel="stylesheet" href="../pwa.css?v=4">
+<script defer src="../pwa.js?v=2"></script>
 </head>
 
 <body><div style="text-align:center;background:#fff1df;padding:8px;color:#784000">Versión demostrativa · Usa únicamente datos ficticios</div>
@@ -26,174 +26,13 @@
         <nav><a href="../index.html">Inicio</a><a href="market.html">Market</a><a href="express.html">Express</a><a href="business.html">Business</a><a href="pedidos.html">Pedidos</a><a href="pagos.html">Pagos</a><a href="rastreo.html">Rastreo</a><a href="login.html">Iniciar sesión</a><a href="registro.html">Registrarse</a></nav>
     </header>
 
-    <main>
-
-        <section class="servicios">
-
-            <form id="formulario-registro"
-                  style="max-width: 480px;">
-
-                <div class="tarjeta">
-
-                    <h2> Crea tu cuenta </h2>
-
-                    <p>
-                        Reg&iacute;strate y comienza a disfrutar
-                        de todos nuestros servicios.
-                    </p>
-
-                    <label for="nombre">Nombre</label>
-                    <input type="text" id="nombre"
-                           autocomplete="given-name" required>
-
-                    <label for="apellido">Apellido</label>
-                    <input type="text" id="apellido"
-                           autocomplete="family-name" required>
-
-                    <label for="correo">
-                        Correo electr&oacute;nico
-                    </label>
-
-                    <input type="email" id="correo"
-                           autocomplete="email" required>
-
-                    <label for="password">
-                        Contrase&ntilde;a
-                    </label>
-
-                    <input type="password" id="password"
-                           minlength="8"
-                           autocomplete="new-password" required>
-
-                    <label for="confirmar">
-                        Confirmar contrase&ntilde;a
-                    </label>
-
-                    <input type="password" id="confirmar"
-                           minlength="8"
-                           autocomplete="new-password" required>
-
-                    <button type="submit" class="btn"
-                            id="btn-registro"
-                            style="width: 100%; margin-top: 25px;">
-                        Crear cuenta
-                    </button>
-
-                    <p id="mensaje" role="status"
-                       style="margin-top: 15px; text-align: center;">
-                    </p>
-
-                    <p style="text-align: center; margin-top: 20px;">
-                        &iquest;Ya tienes una cuenta?
-                        <a href="login.html"
-                           style="color: #198754;">
-                            Inicia sesi&oacute;n
-                        </a>
-                    </p>
-
-                </div>
-
-            </form>
-
-        </section>
-
-    </main>
+    <main><section class="servicios auth-section"><article class="tarjeta auth-card" data-auth-page="registro"><h1>Crea tu cuenta</h1><p>Completa los datos ficticios para comenzar. Después deberás confirmar tu cuenta con un código que aparecerá en un buzón simulado.</p><form id="auth-form"><label for="nombre">Nombre</label><input id="nombre" autocomplete="given-name" required><label for="apellido">Apellido</label><input id="apellido" autocomplete="family-name" required><label for="correo">Correo electrónico</label><input id="correo" type="email" autocomplete="email" required><label for="telefono">Número de teléfono</label><input id="telefono" type="tel" autocomplete="tel" placeholder="+504 0000-0000" required><label for="password">Contraseña</label><input id="password" type="password" minlength="8" maxlength="128" autocomplete="new-password" required><label for="confirmar">Confirmar contraseña</label><input id="confirmar" type="password" minlength="8" maxlength="128" autocomplete="new-password" required><fieldset id="question-enroll"><legend>Preguntas de seguridad (demostración)</legend><p>Usa respuestas inventadas, no información personal real.</p><label for="q1">Pregunta 1</label><select id="q1" required></select><label for="a1">Respuesta 1</label><input id="a1" minlength="3" autocomplete="off" required><label for="q2">Pregunta 2</label><select id="q2" required></select><label for="a2">Respuesta 2</label><input id="a2" minlength="3" autocomplete="off" required></fieldset><button class="btn" type="submit">Crear cuenta</button></form><p class="auth-links">¿Ya tienes cuenta? <a href="login.html">Iniciar sesión</a> · <a href="confirmar.html">Confirmar cuenta pendiente</a></p><p id="auth-message" role="status" aria-live="polite"></p><aside id="demo-mail" class="auth-mail" hidden aria-live="polite"></aside><p id="auth-mode" class="auth-note"></p></article></section></main>
 
     <footer>
         <div class="e360-footer-social"><p>Síguenos</p><div class="e360-social-footer"><a href="https://www.tiktok.com/@entregas360" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M15.5 2h3.1c.3 2.2 1.7 3.7 3.4 4.2v3.1a8 8 0 0 1-3.5-1.5v7.7a6.1 6.1 0 1 1-6.1-6.1v3.2a2.9 2.9 0 1 0 2.9 2.9z"/></svg><span><strong>TikTok</strong><small>@entregas360</small></span></a><a href="https://www.instagram.com/entregas360hn?lqvp=MW0yOHZrb3FtajhrcQ==" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span><strong>Instagram</strong><small>@entregas360hn</small></span></a></div></div>
         <p>Entregas360 | San Pedro Sula, Honduras</p>
         <p>&copy; 2026 Entregas360.</p>
     </footer>
-
-        <script src="../alertas.js"></script>
-
-    <script>
-
-        const formulario = document.getElementById(
-            'formulario-registro'
-        );
-
-        const boton = document.getElementById('btn-registro');
-
-        formulario.addEventListener('submit', async (evento) => {
-
-            evento.preventDefault();
-
-            const nombre = document.getElementById('nombre').value.trim();
-            const apellido = document.getElementById('apellido').value.trim();
-            const correo = document.getElementById('correo').value.trim();
-            const password = document.getElementById('password').value;
-            const confirmar = document.getElementById('confirmar').value;
-
-            if (password !== confirmar) {
-
-                mostrarAlerta({
-                    tipo: 'advertencia',
-                    titulo: 'Las claves no coinciden',
-                    mensaje: 'Verifica que ambas claves sean iguales.',
-                    boton: 'Corregir'
-                });
-
-                return;
-            }
-
-            boton.disabled = true;
-            boton.textContent = 'Registrando...';
-
-            try {
-
-                const respuesta = await fetch('/api/registro', {
-
-                    method: 'POST',
-
-                    headers: {
-                        'Content-Type': 'application/json'
-                    },
-
-                    body: JSON.stringify({
-                        nombre,
-                        apellido,
-                        correo,
-                        password
-                    })
-
-                });
-
-                const datos = await respuesta.json();
-
-                if (!respuesta.ok) {
-                    throw new Error(datos.error || 'Error de registro');
-                }
-
-                formulario.reset();
-
-                mostrarAlerta({
-                    tipo: 'exito',
-                    titulo: '\u00a1Cuenta creada con \u00e9xito!',
-                    mensaje: 'Bienvenido a Entregas360. Tu cuenta esta lista para comenzar a disfrutar de nuestros servicios.',
-                    boton: 'Iniciar sesi\u00f3n',
-                    redireccion: 'login.html'
-                });
-
-            } catch (error) {
-
-                mostrarAlerta({
-                    tipo: 'error',
-                    titulo: 'No se pudo crear la cuenta',
-                    mensaje: error.message,
-                    boton: 'Intentar nuevamente'
-                });
-
-            } finally {
-
-                boton.disabled = false;
-                boton.textContent = 'Crear cuenta';
-
-            }
-
-        });
-
-    </script>
-
+<script src="../auth-ui.js?v=2"></script>
 </body>
 </html>

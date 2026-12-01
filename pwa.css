@@ -68,3 +68,20 @@ header .e360-brand .e360-brand-name span{color:var(--naranja,#f28c28);}
 .e360-social-footer a{border:1px solid #ffffff45;color:#fff;background:#ffffff0b;}.e360-social-footer a:hover{background:#ffffff20;}
 .e360-social-main a:focus-visible,.e360-social-footer a:focus-visible,.e360-brand:focus-visible{outline:3px solid #f28c28;outline-offset:3px;}
 @media(max-width:768px){header .e360-brand img{width:36px;height:36px;}header .e360-brand{gap:7px;font-size:24px;}.e360-video-grid{grid-template-columns:1fr;max-width:340px;gap:16px;}.e360-video-card video{max-height:480px;}.e360-social-panel{padding:20px;gap:16px;}.e360-social-main{width:100%;}.e360-social-main a{flex:1 1 125px;padding:12px;}}
+
+/* Presentación institucional: formato horizontal y adaptable. */
+.e360-institutional{max-width:1100px;}
+.e360-institutional-panel{display:grid;grid-template-columns:minmax(0, .85fr) minmax(0, 1.35fr);gap:28px;align-items:center;border:1px solid #dce5df;border-radius:22px;background:#fff;padding:28px;box-shadow:0 8px 24px #18352a0d;}
+.e360-institutional-copy h2{color:#18352a;margin:0 0 14px;font-size:clamp(26px,3vw,36px);text-align:left;}
+.e360-institutional-copy>p:not(.e360-eyebrow){color:#64748b;line-height:1.65;margin-bottom:14px;}
+.e360-institutional-copy .e360-institutional-duration{font-size:12px;font-weight:700;letter-spacing:.3px;}
+.e360-institutional-copy .btn{display:inline-block;}
+.e360-institutional-player{min-width:0;}
+.e360-institutional-player video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#10291d;border-radius:14px;}
+.e360-institutional-player details{margin-top:10px;font-size:13px;color:#52675b;line-height:1.6;}
+.e360-institutional-player summary{cursor:pointer;font-weight:600;}
+.e360-institutional-player details p{margin:8px 0 0;}
+@media(max-width:768px){.e360-institutional-panel{grid-template-columns:1fr;gap:18px;padding:18px;}.e360-institutional-copy .btn{max-width:100%;}.e360-institutional-copy h2{font-size:27px;}}
+
+/* Formularios de cuenta y recuperación */
+.auth-section{max-width:660px;margin:auto;width:100%}.auth-card{max-width:540px;margin:auto;text-align:left;padding:clamp(20px,4vw,36px)}.auth-card h1{color:#145c3b;font-size:clamp(26px,5vw,34px);margin:0 0 10px}.auth-card h2{text-align:left}.auth-card form{max-width:none;margin:18px 0}.auth-card label{display:block;margin:14px 0 5px;font-weight:600}.auth-card input,.auth-card select{width:100%;box-sizing:border-box;min-height:44px;padding:11px;border:1px solid #cbdad0;border-radius:9px;background:white;color:#173d2b}.auth-card .btn{display:block;width:100%;margin-top:18px}.auth-card fieldset{padding:16px;margin:20px 0 4px;border:1px solid #dce5df;border-radius:12px;min-width:0}.auth-card legend{font-weight:700;color:#145c3b}.auth-links{text-align:center;margin:14px 0}.auth-links a{color:#087c4e;font-weight:600}.auth-secondary{border:1px solid #b9d9c5;border-radius:9px;background:white;color:#145c3b;padding:11px;font:inherit;cursor:pointer}.auth-secondary[aria-pressed=true]{background:#e8f5ed;border-color:#198754}.auth-methods{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.auth-methods button{flex:1 1 180px}#resend{margin-top:12px;width:100%}.auth-note{font-size:12px;color:#64748b;margin-top:15px;line-height:1.5}.auth-mail{margin:16px 0;padding:16px;border:1px solid #dfbf89;background:#fff5e5;border-radius:12px;color:#714100;overflow-wrap:anywhere}.auth-mail strong{display:block;font-size:25px;letter-spacing:4px;margin:8px 0}#auth-message:not(:empty){margin-top:16px;white-space:pre-line;color:#145c3b;font-weight:600}#auth-message[data-error=true]{color:#a32922}[hidden]{display:none!important}
