@@ -4,7 +4,7 @@
   "short_name": "Entregas360",
   "description": "Compra, envía y recibe. Plataforma logística de demostración universitaria.",
   "lang": "es-HN",
-  "start_url": "./index.html",
+  "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f5f8f5",

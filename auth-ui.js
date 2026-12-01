@@ -11,10 +11,10 @@
  function go(url){location.href=url;}
  fillQuestions();if($('auth-mode'))$('auth-mode').textContent='Modo demostración: las cuentas se guardan en este navegador. Los códigos aparecen en un buzón simulado; no se envían correos reales. Usa únicamente datos ficticios.';
  if(page==='registro'){
-  bind(form,'submit',async()=>{const correo=email();const d=await api('registro',{nombre:val('nombre'),apellido:val('apellido'),correo,telefono:val('telefono'),password:password(),questions:questions(),answers:answers()});sessionStorage.setItem('e360-confirm-email',correo);if(d.demoCode)sessionStorage.setItem('e360-confirm-code',d.demoCode);go('confirmar.html');});
+  bind(form,'submit',async()=>{const correo=email();const d=await api('registro',{nombre:val('nombre'),apellido:val('apellido'),correo,telefono:val('telefono'),password:password(),questions:questions(),answers:answers()});sessionStorage.setItem('e360-confirm-email',correo);if(d.demoCode)sessionStorage.setItem('e360-confirm-code',d.demoCode);go('../confirmar/');});
  }
  if(page==='login'){
-  bind(form,'submit',async()=>{await api('login',{correo:email(),password:val('password')});go('../index.html');});
+  bind(form,'submit',async()=>{await api('login',{correo:email(),password:val('password')});go('../');});
  }
  if(page==='confirmar'){
   $('correo').value=sessionStorage.getItem('e360-confirm-email')||'';const code=sessionStorage.getItem('e360-confirm-code');if(code){mail(code,'Confirmación de cuenta');sessionStorage.removeItem('e360-confirm-code');}

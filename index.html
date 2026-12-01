@@ -1,13 +1,13 @@
 <!DOCTYPE html>
 <html lang="es">
-<head>
+<head><script>if(location.pathname.endsWith('/index.html'))history.replaceState(null,'',location.pathname.slice(0,-10)+location.search+location.hash);</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Entregas360 | Inicio</title>
     <link rel="stylesheet" href="styles.css">
-<script src="demo-api.js?v=7"></script>
+<script src="demo-api.js?v=8"></script>
 <style>.e360-photo{width:100%;height:155px;object-fit:cover;border-radius:12px;margin-bottom:12px}.e360-placeholder{height:155px;background:#e6f1e9;color:#176344;display:grid;place-items:center;border-radius:12px;margin-bottom:12px;font-size:38px}.e360-summary{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}.e360-summary>div{flex:1;min-width:130px;background:white;border:1px solid #dce7df;padding:18px;border-radius:14px}.e360-summary strong{display:block;font-size:24px;color:#087c4e}.e360-tools{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0}.e360-tools input,.e360-tools select{padding:12px;border:1px solid #bdcec3;border-radius:8px;max-width:100%}.e360-status{font-weight:600;color:#087c4e}.e360-card{margin:14px 0;text-align:left}.e360-card .btn{margin:8px 8px 0 0;display:inline-block}header nav{flex-wrap:wrap;gap:12px} @media(max-width:800px){header{flex-wrap:wrap;gap:12px}header nav{justify-content:flex-start}} </style>
-<link rel="manifest" href="manifest.json?v=2">
+<link rel="manifest" href="manifest.json?v=8">
 <meta name="theme-color" content="#145c3b">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Entregas360">
@@ -15,15 +15,15 @@
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=2">
 <link rel="icon" type="image/png" href="icono.png?v=2">
 <link rel="stylesheet" href="pwa.css?v=4">
-<script defer src="pwa.js?v=2"></script>
+<script defer src="pwa.js?v=8"></script>
 </head>
 
 <body><div style="text-align:center;background:#fff1df;padding:8px;color:#784000">Versión demostrativa · Usa únicamente datos ficticios</div>
 
     <header>
-        <a href="index.html" class="logo e360-brand" aria-label="Entregas360 - Inicio"><img src="icono.png?v=2" alt="" width="42" height="42"><span class="e360-brand-name">Entregas<span>360</span></span></a>
+        <a href="./" class="logo e360-brand" aria-label="Entregas360 - Inicio"><img src="icono.png?v=2" alt="" width="42" height="42"><span class="e360-brand-name">Entregas<span>360</span></span></a>
 
-        <nav><a href="index.html">Inicio</a><a href="pages/market.html">Market</a><a href="pages/express.html">Express</a><a href="pages/business.html">Business</a><a href="pages/pedidos.html">Pedidos</a><a href="pages/pagos.html">Pagos</a><a href="pages/rastreo.html">Rastreo</a><a href="pages/login.html">Iniciar sesión</a><a href="pages/registro.html">Registrarse</a></nav>
+        <nav><a href="./">Inicio</a><a href="market/">Market</a><a href="express/">Express</a><a href="business/">Business</a><a href="pedidos/">Pedidos</a><a href="pagos/">Pagos</a><a href="rastreo/">Rastreo</a><a href="login/">Iniciar sesión</a><a href="registro/">Registrarse</a></nav>
     </header>
 
     <main>
@@ -46,11 +46,11 @@
                 </p>
 
                 <div class="acciones">
-                    <a href="pages/market.html" class="btn">
+                    <a href="market/" class="btn">
                         Comprar ahora
                     </a>
 
-                    <a href="pages/express.html"
+                    <a href="express/"
                        class="btn-secundario">
                         Enviar un paquete
                     </a>
@@ -73,7 +73,7 @@
                         farmacias y comercios locales.
                     </p>
 
-                    <a href="pages/market.html" class="btn">
+                    <a href="market/" class="btn">
                         Explorar Market
                     </a>
                 </article>
@@ -86,7 +86,7 @@
                         de manera r&aacute;pida y segura.
                     </p>
 
-                    <a href="pages/express.html" class="btn">
+                    <a href="express/" class="btn">
                         Explorar Express
                     </a>
                 </article>
@@ -99,7 +99,7 @@
                         o emprendimiento desde un solo lugar.
                     </p>
 
-                    <a href="pages/business.html" class="btn">
+                    <a href="business/" class="btn">
                         Explorar Business
                     </a>
                 </article>
@@ -141,7 +141,7 @@
                     <h2 id="e360-media-title">Todo lo que necesitas, en una sola plataforma</h2>
                     <p>Descubre cómo comprar, enviar paquetes y gestionar tus entregas con Entregas360.</p>
                     <p class="e360-institutional-duration">Video promocional · 15 segundos</p>
-                    <a href="pages/market.html" class="btn">Explorar nuestros servicios</a>
+                    <a href="market/" class="btn">Explorar nuestros servicios</a>
                 </div>
                 <div class="e360-video-card" style="width:100%;max-width:300px;justify-self:center;">
                     <!-- SUBIR EL VIDEO A: videos/entregas360-promocional.mp4 -->
@@ -168,7 +168,7 @@
      </footer>
 
     <script src="alertas.js?v=2"></script>
-    <script src="sesion.js?v=4"></script>
+    <script src="sesion.js?v=8"></script>
 
 <script>function foto(card,path,alt,emoji){const box=document.createElement('div');box.className='e360-placeholder';box.textContent=emoji;box.setAttribute('aria-label',alt);const img=new Image();img.className='e360-photo';img.alt=alt;img.onload=()=>box.replaceWith(img);img.src=path;card.prepend(box);} document.querySelectorAll('.tarjeta').forEach(c=>{const h=c.querySelector('h3')?.textContent||'';for(const [n,e] of [['market','🛒'],['express','📦'],['business','🏢']])if(h.toLowerCase().includes(n))foto(c,'images/'+n+'.jpg',h,e);});</script></body>
 </html>

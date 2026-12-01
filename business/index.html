@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><script>if(location.pathname.endsWith('/index.html'))history.replaceState(null,'',location.pathname.slice(0,-10)+location.search+location.hash);</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Entregas360 | Business</title>
+    <link rel="stylesheet" href="../styles.css">
+<script src="../demo-api.js?v=8"></script>
+<style>.e360-photo{width:100%;height:155px;object-fit:cover;border-radius:12px;margin-bottom:12px}.e360-placeholder{height:155px;background:#e6f1e9;color:#176344;display:grid;place-items:center;border-radius:12px;margin-bottom:12px;font-size:38px}.e360-summary{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}.e360-summary>div{flex:1;min-width:130px;background:white;border:1px solid #dce7df;padding:18px;border-radius:14px}.e360-summary strong{display:block;font-size:24px;color:#087c4e}.e360-tools{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0}.e360-tools input,.e360-tools select{padding:12px;border:1px solid #bdcec3;border-radius:8px;max-width:100%}.e360-status{font-weight:600;color:#087c4e}.e360-card{margin:14px 0;text-align:left}.e360-card .btn{margin:8px 8px 0 0;display:inline-block}header nav{flex-wrap:wrap;gap:12px} @media(max-width:800px){header{flex-wrap:wrap;gap:12px}header nav{justify-content:flex-start}} </style>
+<link rel="manifest" href="../manifest.json?v=8">
+<meta name="theme-color" content="#145c3b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Entregas360">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png?v=2">
+<link rel="icon" type="image/png" href="../icono.png?v=2">
+<link rel="stylesheet" href="../pwa.css?v=4">
+<script defer src="../pwa.js?v=8"></script>
+</head>
+
+<body><div style="text-align:center;background:#fff1df;padding:8px;color:#784000">Versión demostrativa · Usa únicamente datos ficticios</div>
+
+    <header>
+        <a href="../" class="logo e360-brand" aria-label="Entregas360 - Inicio"><img src="../icono.png?v=2" alt="" width="42" height="42"><span class="e360-brand-name">Entregas<span>360</span></span></a>
+
+        <nav><a href="../">Inicio</a><a href="../market/">Market</a><a href="../express/">Express</a><a href="../business/">Business</a><a href="../pedidos/">Pedidos</a><a href="../pagos/">Pagos</a><a href="../rastreo/">Rastreo</a><a href="../login/">Iniciar sesión</a><a href="../registro/">Registrarse</a></nav>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="hero-content">
+
+                <p class="etiqueta">ENTREGAS360 BUSINESS</p>
+
+                <h1>
+                    Tu negocio crece.<br>
+                    Nosotros lo entregamos.
+                </h1>
+
+                <p>
+                    Simplifica la log&iacute;stica de tu empresa,
+                    gestiona tus env&iacute;os y entrega tus productos
+                    a m&aacute;s clientes desde una sola plataforma.
+                </p>
+
+                <div class="acciones">
+
+                    <a href="#registro-empresa" class="btn">
+                        Registrar mi negocio
+                    </a>
+
+                    <a href="../login/" class="btn-secundario">
+                        Acceder a mi cuenta
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+        <section class="servicios">
+
+            <h2>Soluciones para tu negocio</h2>
+
+            <div class="tarjetas">
+
+                <article class="tarjeta">
+                    <h3>Gesti&oacute;n de entregas</h3>
+                    <p>
+                        Solicita y administra los env&iacute;os
+                        de tu negocio desde un solo lugar.
+                    </p>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Seguimiento de pedidos</h3>
+                    <p>
+                        Consulta el estado de tus entregas
+                        y mant&eacute;n informados a tus clientes.
+                    </p>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Reportes empresariales</h3>
+                    <p>
+                        Consulta tu historial de env&iacute;os,
+                        costos y rendimiento log&iacute;stico.
+                    </p>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Entregas programadas</h3>
+                    <p>
+                        Organiza las recogidas y entregas
+                        seg&uacute;n las necesidades de tu negocio.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="servicios">
+
+            <h2>&iquest;Para qui&eacute;n es Business?</h2>
+
+            <div class="tarjetas">
+
+                <article class="tarjeta">
+                    <h3>Emprendedores</h3>
+                    <p>
+                        Negocios independientes que necesitan
+                        entregar sus productos.
+                    </p>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Tiendas en l&iacute;nea</h3>
+                    <p>
+                        Comercios que venden por Instagram,
+                        Facebook, WhatsApp o sitios web.
+                    </p>
+                </article>
+
+                <article class="tarjeta">
+                    <h3>Peque&ntilde;as y medianas empresas</h3>
+                    <p>
+                        Empresas que buscan optimizar
+                        sus operaciones de entrega.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="servicios" id="registro-empresa">
+
+            <h2>Registra tu negocio</h2>
+
+            <p>
+                Completa la informaci&oacute;n de tu empresa
+                para comenzar a utilizar Entregas360 Business.
+            </p>
+
+            <form id="formulario-business">
+
+                <div class="tarjeta">
+
+                    <h3>Informaci&oacute;n empresarial</h3>
+
+                    <label for="empresa">Nombre del negocio</label>
+                    <input type="text" id="empresa" required>
+
+                    <label for="rtn">RTN (opcional)</label>
+                    <input type="text" id="rtn">
+
+                    <label for="actividad">Tipo de negocio</label>
+
+                    <select id="actividad" required>
+                        <option value="">Seleccionar</option>
+                        <option value="emprendimiento">
+                            Emprendimiento
+                        </option>
+                        <option value="tienda">
+                            Tienda en linea
+                        </option>
+                        <option value="empresa">
+                            Empresa
+                        </option>
+                        <option value="otro">
+                            Otro
+                        </option>
+                    </select>
+
+                    <label for="direccion">
+                        Direcci&oacute;n del negocio
+                    </label>
+
+                    <input type="text" id="direccion" required>
+
+                </div>
+
+                <div class="tarjeta">
+
+                    <h3>Datos de contacto</h3>
+
+                    <label for="responsable">
+                        Nombre del responsable
+                    </label>
+
+                    <input type="text" id="responsable" required>
+
+                    <label for="correo">
+                        Correo electr&oacute;nico
+                    </label>
+
+                    <input type="email" id="correo" required>
+
+                    <label for="telefono">Tel&eacute;fono</label>
+
+                    <input type="tel" id="telefono" required>
+
+                </div>
+
+                <div class="tarjeta">
+
+                    <h3>Necesidades log&iacute;sticas</h3>
+
+                    <label for="volumen">
+                        Cantidad estimada de env&iacute;os mensuales
+                    </label>
+
+                    <select id="volumen" required>
+                        <option value="">Seleccionar</option>
+                        <option value="1-20">1 a 20 envios</option>
+                        <option value="21-50">21 a 50 envios</option>
+                        <option value="51-100">51 a 100 envios</option>
+                        <option value="100+">Mas de 100 envios</option>
+                    </select>
+
+                    <label for="comentarios">
+                        Informaci&oacute;n adicional
+                    </label>
+
+                    <textarea id="comentarios" rows="4"></textarea>
+
+                </div>
+
+                <button type="button" class="btn" disabled>
+                    Solicitar cotización empresarial
+                </button>
+
+                <p>Solicitud simulada. No implica un compromiso comercial real.</p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="e360-footer-social"><p>Síguenos</p><div class="e360-social-footer"><a href="https://www.tiktok.com/@entregas360" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M15.5 2h3.1c.3 2.2 1.7 3.7 3.4 4.2v3.1a8 8 0 0 1-3.5-1.5v7.7a6.1 6.1 0 1 1-6.1-6.1v3.2a2.9 2.9 0 1 0 2.9 2.9z"/></svg><span><strong>TikTok</strong><small>@entregas360</small></span></a><a href="https://www.instagram.com/entregas360hn?lqvp=MW0yOHZrb3FtajhrcQ==" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span><strong>Instagram</strong><small>@entregas360hn</small></span></a></div></div>
+        <p>Entregas360 | San Pedro Sula, Honduras</p>
+        <p>&copy; 2026 Entregas360. Todos los derechos reservados.</p>
+    </footer>
+
+<script src="../alertas.js?v=2"></script>
+<script src="../sesion.js?v=8"></script>
+
+<script>document.addEventListener('submit',function(e){const f=e.target;if(!['formulario-express','formulario-business'].includes(f.id))return;e.preventDefault();e.stopImmediatePropagation();const uid=JSON.parse(localStorage.getItem((window.E360StorePrefix+'session'))||'null');if(!uid){mostrarAlerta({tipo:'advertencia',titulo:'Inicia sesión',mensaje:'Usa una cuenta ficticia para continuar.',redireccion:'../login/'});return}const k='e360demo-v1-orders-'+uid,a=JSON.parse(localStorage.getItem(k)||'[]'),express=f.id==='formulario-express',id='E360-'+Date.now().toString(36).toUpperCase();a.push({id,type:express?'Express':'Business',total:express?80:0,detail:express?'Envío de demostración':'Solicitud de cotización',paid:false});localStorage.setItem(k,JSON.stringify(a));mostrarAlerta({tipo:'exito',titulo:'Solicitud registrada',mensaje:'Código: '+id,boton:'Ver mis pedidos',redireccion:'../pedidos/'});},true);</script></body>
+</html>

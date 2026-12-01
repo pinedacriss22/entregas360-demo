@@ -22,8 +22,8 @@ async function verificarSesion() {
             const ruta = new URL(enlace.href).pathname;
 
             if (
-                ruta.endsWith('/login.html') ||
-                ruta.endsWith('/registro.html')
+                ruta.endsWith('/login/') ||
+                ruta.endsWith('/registro/')
             ) {
                 enlace.remove();
             }
@@ -102,12 +102,12 @@ async function verificarSesion() {
                     margin:10px 0;
                 ">
 
-                <a href="${new URL('pages/perfil.html', e360SessionRoot).href}"
+                <a href="${new URL('perfil/', e360SessionRoot).href}"
                     style="display:block;padding:12px 0;">
                     Mi perfil
                 </a>
 
-                <a href="${new URL('pages/rastreo.html', e360SessionRoot).href}"
+                <a href="${new URL('rastreo/', e360SessionRoot).href}"
                     style="display:block;padding:12px 0;">
                     Mis pedidos
                 </a>
@@ -210,14 +210,14 @@ async function cerrarSesion() {
             titulo: 'Sesi\u00f3n cerrada correctamente',
             mensaje: 'Gracias por utilizar Entregas360. Esperamos verte pronto.',
             boton: 'Aceptar',
-            redireccion: new URL('index.html', e360SessionRoot).href
+            redireccion: new URL('./', e360SessionRoot).href
         });
 
     } catch (error) {
 
         console.error('Error al mostrar alerta:', error);
 
-        window.location.href = new URL('index.html', e360SessionRoot).href;
+        window.location.href = new URL('./', e360SessionRoot).href;
 
     }
 }

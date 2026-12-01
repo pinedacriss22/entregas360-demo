@@ -44,11 +44,11 @@
     nav.addEventListener('click',e=>{if(e.target.closest('a')){header.classList.remove('e360-nav-open');menu.setAttribute('aria-expanded','false');}});
     const installButton=make('button','e360-install-button'); installButton.type='button'; installButton.dataset.e360Install=''; installButton.innerHTML=icon('install')+'<span>Instalar app</span>'; installButton.hidden=standalone(); installButton.onclick=install; nav.append(installButton);
     const bar=make('nav','e360-bottom-nav'); bar.setAttribute('aria-label','Navegación móvil');
-    const entries=[['home','Inicio','index.html'],['market','Market','pages/market.html'],['express','Express','pages/express.html'],['orders','Pedidos','pages/pedidos.html'],['track','Rastreo','pages/rastreo.html']];
-    const current=location.pathname.endsWith('/')?location.pathname+'index.html':location.pathname;
+    const entries=[['home','Inicio','./'],['market','Market','market/'],['express','Express','express/'],['orders','Pedidos','pedidos/'],['track','Rastreo','rastreo/']];
+    const current=location.pathname.replace(/index\.html$/, '');
     for(const [i,label,path] of entries){const a=make('a',''); a.href=url(path); a.innerHTML=icon(i)+'<span>'+label+'</span>'; if(current===new URL(a.href).pathname)a.setAttribute('aria-current','page');bar.append(a);}
     document.body.append(bar);document.body.classList.add('e360-pwa-ready');
-    if(current===new URL(url('index.html')).pathname && !standalone()){
+    if(current===new URL(url('./')).pathname && !standalone()){
       const panel=make('section','e360-install-panel');panel.dataset.e360Install='';
       const img=make('img','');img.src=url('icons/icon-192.png');img.alt='';img.width=52;img.height=52;
       const copy=make('div','e360-install-copy');copy.append(make('strong','','Entregas360 en tu teléfono'),make('p','','Instala la app gratis y accede desde tu pantalla de inicio.'));

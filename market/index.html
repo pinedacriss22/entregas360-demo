@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head><script>if(location.pathname.endsWith('/index.html'))history.replaceState(null,'',location.pathname.slice(0,-10)+location.search+location.hash);</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Entregas360 | Market</title>
+    <link rel="stylesheet" href="../styles.css">
+<script src="../demo-api.js?v=8"></script>
+<style>.e360-photo{width:100%;height:155px;object-fit:cover;border-radius:12px;margin-bottom:12px}.e360-placeholder{height:155px;background:#e6f1e9;color:#176344;display:grid;place-items:center;border-radius:12px;margin-bottom:12px;font-size:38px}.e360-summary{display:flex;gap:12px;flex-wrap:wrap;margin:20px 0}.e360-summary>div{flex:1;min-width:130px;background:white;border:1px solid #dce7df;padding:18px;border-radius:14px}.e360-summary strong{display:block;font-size:24px;color:#087c4e}.e360-tools{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0}.e360-tools input,.e360-tools select{padding:12px;border:1px solid #bdcec3;border-radius:8px;max-width:100%}.e360-status{font-weight:600;color:#087c4e}.e360-card{margin:14px 0;text-align:left}.e360-card .btn{margin:8px 8px 0 0;display:inline-block}header nav{flex-wrap:wrap;gap:12px} @media(max-width:800px){header{flex-wrap:wrap;gap:12px}header nav{justify-content:flex-start}} </style>
+<link rel="manifest" href="../manifest.json?v=8">
+<meta name="theme-color" content="#145c3b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Entregas360">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png?v=2">
+<link rel="icon" type="image/png" href="../icono.png?v=2">
+<link rel="stylesheet" href="../pwa.css?v=4">
+<script defer src="../pwa.js?v=8"></script>
+</head>
+
+<body><div style="text-align:center;background:#fff1df;padding:8px;color:#784000">Versión demostrativa · Usa únicamente datos ficticios</div>
+
+    <header>
+        <a href="../" class="logo e360-brand" aria-label="Entregas360 - Inicio"><img src="../icono.png?v=2" alt="" width="42" height="42"><span class="e360-brand-name">Entregas<span>360</span></span></a>
+
+        <nav><a href="../">Inicio</a><a href="../market/">Market</a><a href="../express/">Express</a><a href="../business/">Business</a><a href="../pedidos/">Pedidos</a><a href="../pagos/">Pagos</a><a href="../rastreo/">Rastreo</a><a href="../login/">Iniciar sesión</a><a href="../registro/">Registrarse</a></nav>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <div class="hero-content">
+
+                <p class="etiqueta">ENTREGAS360 MARKET</p>
+
+                <h1>Lo que necesitas,<br>a tu alcance.</h1>
+
+                <p>
+                    Explora restaurantes, supermercados,
+                    farmacias y tus comercios favoritos.
+                </p>
+
+                <div class="acciones">
+                    <a href="#catalogo" class="btn">
+                        Explorar comercios
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="servicios" id="catalogo">
+
+            <h2>&iquest;Qu&eacute; necesitas hoy?</h2>
+
+            <input
+                type="search"
+                id="buscador"
+                placeholder="Buscar productos o comercios"
+            >
+
+            <h2>Categor&iacute;as</h2>
+
+            <div class="tarjetas" id="categorias">
+                <p>Cargando categor&iacute;as...</p>
+            </div>
+
+            <h2>Comercios disponibles</h2>
+
+            <div class="tarjetas" id="comercios">
+                <p>Cargando comercios...</p>
+            </div>
+
+            <h2>Productos disponibles</h2><a class="btn" id="cart-count" href="../pedidos/">Ver carrito</a>
+
+            <div class="tarjetas" id="productos">
+                <p>Cargando productos...</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="e360-footer-social"><p>Síguenos</p><div class="e360-social-footer"><a href="https://www.tiktok.com/@entregas360" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M15.5 2h3.1c.3 2.2 1.7 3.7 3.4 4.2v3.1a8 8 0 0 1-3.5-1.5v7.7a6.1 6.1 0 1 1-6.1-6.1v3.2a2.9 2.9 0 1 0 2.9 2.9z"/></svg><span><strong>TikTok</strong><small>@entregas360</small></span></a><a href="https://www.instagram.com/entregas360hn?lqvp=MW0yOHZrb3FtajhrcQ==" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span><strong>Instagram</strong><small>@entregas360hn</small></span></a></div></div>
+        <p>Entregas360 | San Pedro Sula, Honduras</p>
+        <p>&copy; 2026 Entregas360. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>function foto(card,path,alt,emoji){const box=document.createElement('div');box.className='e360-placeholder';box.textContent=emoji;box.setAttribute('aria-label',alt);const img=new Image();img.className='e360-photo';img.alt=alt;img.onload=()=>box.replaceWith(img);img.src=path;card.prepend(box);}
+let categorias = [];
+let comercios = [];
+let productos = [];
+let categoriaSeleccionada = null;
+
+// Consultar las API
+
+async function consultarAPI(ruta) {
+    const respuesta = await fetch(ruta);
+
+    if (!respuesta.ok) {
+        throw new Error('Error al consultar ' + ruta);
+    }
+
+    return await respuesta.json();
+}
+
+// Crear tarjetas
+
+function crearTarjeta(titulo, descripcion) {
+    const tarjeta = document.createElement('article');
+    tarjeta.className = 'tarjeta';
+
+    const encabezado = document.createElement('h3');
+    encabezado.textContent = titulo;
+
+    const texto = document.createElement('p');
+    texto.textContent = descripcion;
+
+    tarjeta.append(encabezado, texto);
+
+    return tarjeta;
+}
+
+// Formato de precios
+
+function precio(valor) {
+    return 'L ' + Number(valor).toFixed(2);
+}
+
+// Mostrar categorias
+
+function mostrarCategorias() {
+    const contenedor = document.getElementById('categorias');
+    contenedor.replaceChildren();
+
+    const todos = document.createElement('button');
+    todos.className = 'btn';
+    todos.textContent = 'Todos';
+
+    todos.onclick = () => {
+        categoriaSeleccionada = null;
+        mostrarCatalogo();
+    };
+
+    contenedor.appendChild(todos);
+
+    categorias.forEach(categoria => {
+        const boton = document.createElement('button');
+
+        boton.className = 'btn';
+        boton.textContent = categoria.nombre;
+
+        boton.onclick = () => {
+            categoriaSeleccionada = categoria.id;
+            mostrarCatalogo();
+        };
+
+        contenedor.appendChild(boton);
+    });
+}
+
+// Mostrar comercios
+
+function mostrarComercios(lista) {
+    const contenedor = document.getElementById('comercios');
+    contenedor.replaceChildren();
+
+    if (lista.length === 0) {
+        contenedor.textContent = 'No se encontraron comercios.';
+        return;
+    }
+
+    lista.forEach(comercio => {
+        const tarjeta = crearTarjeta(
+            comercio.nombre,
+            comercio.descripcion || ''
+        );
+
+        const envio = document.createElement('p');
+
+        envio.textContent =
+            'Costo de envio: ' + precio(comercio.costo_envio);
+
+        foto(tarjeta,'../images/comercio-'+comercio.id+'.jpg',comercio.nombre,'🏪'); tarjeta.appendChild(envio);
+        contenedor.appendChild(tarjeta);
+    });
+}
+
+// Mostrar productos
+
+function mostrarProductos(lista) {
+    const contenedor = document.getElementById('productos');
+    contenedor.replaceChildren();
+
+    if (lista.length === 0) {
+        contenedor.textContent = 'No se encontraron productos.';
+        return;
+    }
+
+    lista.forEach(producto => {
+        const tarjeta = crearTarjeta(
+            producto.nombre,
+            producto.descripcion || ''
+        );
+
+        const comercio = document.createElement('p');
+        comercio.textContent = producto.comercio;
+
+        const valor = document.createElement('h3');
+        valor.textContent = precio(producto.precio);
+        valor.style.color = '#198754';
+
+        const stock = document.createElement('p');
+
+        stock.textContent = producto.stock > 0
+            ? 'Disponible: ' + producto.stock + ' unidades'
+            : 'Agotado';
+
+        foto(tarjeta,'../images/producto-'+producto.id+'.jpg',producto.nombre,'🛍️'); tarjeta.append(comercio, valor, stock); const agregar=document.createElement('button'); agregar.className='btn'; agregar.textContent='Agregar al carrito'; agregar.onclick=()=>{const uid=JSON.parse(localStorage.getItem((window.E360StorePrefix+'session'))||'null');if(!uid){location.href='../login/';return}const k=(window.E360StorePrefix+'cart-')+uid,a=JSON.parse(localStorage.getItem(k)||'[]');a.push(producto.id);localStorage.setItem(k,JSON.stringify(a));actualizarCarrito();mostrarAlerta({tipo:'exito',titulo:'Producto agregado',mensaje:producto.nombre+' se agregó al carrito.'});}; tarjeta.append(agregar);
+        contenedor.appendChild(tarjeta);
+    });
+}
+
+// Normalizar texto para las busquedas
+
+function normalizar(texto) {
+    return String(texto || '')
+        .toLowerCase()
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '');
+}
+
+// Filtrar catalogo
+
+function mostrarCatalogo() {
+    const busqueda = normalizar(
+        document.getElementById('buscador').value
+    );
+
+    const comerciosCategoria = comercios.filter(comercio =>
+        categoriaSeleccionada === null ||
+        comercio.categoria_id === categoriaSeleccionada
+    );
+
+    const ids = comerciosCategoria.map(comercio => comercio.id);
+
+    const productosFiltrados = productos.filter(producto =>
+        ids.includes(producto.comercio_id) &&
+        normalizar(
+            producto.nombre + ' ' +
+            producto.descripcion + ' ' +
+            producto.comercio
+        ).includes(busqueda)
+    );
+
+    const comerciosFiltrados = comerciosCategoria.filter(comercio =>
+        normalizar(comercio.nombre).includes(busqueda) ||
+        productosFiltrados.some(
+            producto => producto.comercio_id === comercio.id
+        )
+    );
+
+    mostrarComercios(comerciosFiltrados);
+    mostrarProductos(productosFiltrados);
+}
+
+// Cargar informacion desde MySQL
+
+async function iniciarCatalogo() {
+    try {
+        [categorias, comercios, productos] = await Promise.all([
+            consultarAPI('/api/categorias'),
+            consultarAPI('/api/comercios'),
+            consultarAPI('/api/productos')
+        ]);
+
+        mostrarCategorias();
+        mostrarCatalogo();
+
+        document.getElementById('buscador')
+            .addEventListener('input', mostrarCatalogo);
+
+        console.log('Catalogo cargado correctamente');
+
+    } catch (error) {
+        console.error(error);
+
+        document.getElementById('productos').textContent =
+            'No se pudo cargar el catalogo.';
+
+        document.getElementById('comercios').textContent =
+            'No se pudieron cargar los comercios.';
+
+        document.getElementById('categorias').textContent =
+            'No se pudieron cargar las categorias.';
+    }
+}
+
+document.addEventListener('DOMContentLoaded', iniciarCatalogo);
+function actualizarCarrito(){const uid=JSON.parse(localStorage.getItem((window.E360StorePrefix+'session'))||'null');document.getElementById('cart-count').textContent='Ver carrito ('+(uid?JSON.parse(localStorage.getItem((window.E360StorePrefix+'cart-')+uid)||'[]').length:0)+')'} document.addEventListener('DOMContentLoaded',actualizarCarrito);</script>
+<script src="../alertas.js?v=2"></script>
+<script src="../sesion.js?v=8"></script>
+</body>
+</html>
