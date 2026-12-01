@@ -1,5 +1,8 @@
 (()=>{
-const key='e360demo-v1-', read=(k,d)=>JSON.parse(localStorage.getItem(key+k)||JSON.stringify(d)), save=(k,v)=>localStorage.setItem(key+k,JSON.stringify(v));
+const key='e360demo-v1-';
+// Shared storage prefix for every module. Keep existing accounts and orders.
+window.E360StorePrefix=key;
+const read=(k,d)=>JSON.parse(localStorage.getItem(key+k)||JSON.stringify(d)), save=(k,v)=>localStorage.setItem(key+k,JSON.stringify(v));
 const categories=['Restaurantes','Supermercados','Farmacias'].map((nombre,i)=>({id:i+1,nombre}));
 const shops=['Cocina 360','Market Central','Farmacia Demo'].map((nombre,i)=>({id:i+1,nombre,categoria_id:i+1,descripcion:'Comercio ficticio de demostración',costo_envio:45}));
 const products=['Hamburguesa','Pizza personal','Canasta básica','Jugo natural','Vitaminas','Botiquín'].map((nombre,i)=>({id:i+1,nombre,descripcion:'Producto de demostración',comercio_id:Math.floor(i/2)+1,comercio:shops[Math.floor(i/2)].nombre,precio:[120,150,280,35,95,180][i],stock:20}));

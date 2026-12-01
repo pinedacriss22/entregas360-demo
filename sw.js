@@ -1,12 +1,12 @@
 /* Entregas360 PWA: solo recursos estáticos propios. */
-const CACHE = 'e360-pwa-static-v6';
+const CACHE = 'e360-pwa-static-v7';
 const SCOPE = self.registration.scope;
 const FILES = [
   "./",
   "alertas.js",
   "alertas.js?v=2",
   "demo-api.js",
-  "demo-api.js?v=6",
+  "demo-api.js?v=7",
   "auth-ui.js?v=2",
   "direcciones.js",
   "direcciones.js?v=4",
@@ -57,7 +57,7 @@ const FILES = [
 ];
 const allowed = new Set(FILES.map(p => new URL(p,SCOPE).pathname));
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES.map(p => new Request(new URL(p,SCOPE),{cache:'reload'})))));
+  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES.map(p => new Request(new URL(p,SCOPE),{cache:'reload'})))).then(()=>self.skipWaiting()));
 });
 self.addEventListener('activate', event => {
   event.waitUntil((async()=>{for(const key of await caches.keys())if(key.startsWith('e360-pwa-static-') && key!==CACHE)await caches.delete(key);await self.clients.claim();})());
