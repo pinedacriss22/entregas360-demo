@@ -1,5 +1,5 @@
 /* Entregas360 PWA: solo recursos estáticos propios. */
-const CACHE = 'e360-pwa-static-v9';
+const CACHE = 'e360-pwa-static-v10';
 const SCOPE = self.registration.scope;
 const FILES = [
   "./",
@@ -80,6 +80,7 @@ const FILES = [
   "pwa.css?v=4",
   "icons/apple-touch-icon.png?v=2",
   "videos/portada-promocional.jpg",
+  "videos/portada-tutorial-app.jpg",
   "pwa.js",
   "pwa.js?v=8",
   "sesion.js",

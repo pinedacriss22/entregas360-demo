@@ -16,6 +16,12 @@
 <link rel="icon" type="image/png" href="icono.png?v=2">
 <link rel="stylesheet" href="pwa.css?v=4">
 <script defer src="pwa.js?v=8"></script>
+<style>
+.e360-install-tutorial{margin:0 5% 24px;padding:clamp(16px,3vw,26px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);align-items:center;gap:24px;border:1px solid #dce5df;border-radius:18px;background:#fff;box-shadow:0 8px 24px #18352a0d;scroll-margin-top:90px}
+.e360-install-tutorial h2{text-align:left;margin:0 0 12px;color:#18352a;font-size:clamp(23px,3vw,32px)}
+.e360-install-tutorial p:not(.e360-eyebrow){color:#52675b;line-height:1.6;margin:0 0 12px}.e360-install-tutorial video{display:block;width:100%;max-width:270px;aspect-ratio:9/16;object-fit:contain;background:#10291d;border-radius:14px;justify-self:center}.e360-install-tutorial details{margin-top:14px;font-size:14px;color:#315544;line-height:1.55}.e360-install-tutorial summary{cursor:pointer;font-weight:700;color:#145c3b}.e360-install-tutorial details p{margin:10px 0!important}.e360-install-tutorial .e360-platforms{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.e360-install-tutorial .e360-platforms span{padding:6px 12px;background:#e8f5ed;border-radius:20px;color:#145c3b;font-size:12px;font-weight:700}
+@media(max-width:768px){.e360-install-tutorial{margin:0 4% 20px;grid-template-columns:1fr;gap:14px}.e360-install-tutorial video{max-width:260px}}
+</style>
 </head>
 
 <body><div style="text-align:center;background:#fff1df;padding:8px;color:#784000">Versión demostrativa · Usa únicamente datos ficticios</div>
@@ -57,6 +63,26 @@
                 </div>
 
             </div>
+        </section>
+
+        <!-- El panel dinámico Instalar app se inserta justo después del hero y antes de este tutorial. -->
+        <section class="e360-install-tutorial" id="tutorial-app" aria-labelledby="tutorial-app-title">
+            <div>
+                <p class="e360-eyebrow">ENTREGAS360 EN TU TELÉFONO</p>
+                <h2 id="tutorial-app-title">¿Cómo instalar nuestra app?</h2>
+                <p>Aprende a instalar Entregas360 directamente desde tu navegador, sin pasar por una tienda de aplicaciones.</p>
+                <div class="e360-platforms"><span>Android · Chrome</span><span>iPhone · Safari</span></div>
+                <p><strong>Video tutorial · 20 segundos · Sin audio</strong></p>
+                <details><summary>Ver instrucciones de instalación</summary>
+                    <p><strong>Android:</strong> abre entregas360.website en Chrome. Toca los tres puntos, selecciona la opción de instalar la aplicación (puede aparecer dentro de la opción para añadir a la pantalla de inicio o crear un acceso directo) y confirma la instalación.</p>
+                    <p><strong>iPhone:</strong> abre entregas360.website en Safari. Toca Compartir, selecciona Agregar a pantalla de inicio, activa Abrir como app web si aparece y toca Agregar.</p>
+                    <p>Después, busca el icono de Entregas360 en tu pantalla de inicio. Los nombres de las opciones pueden variar según la versión del navegador.</p>
+                </details>
+            </div>
+            <video controls playsinline preload="none" poster="videos/portada-tutorial-app.jpg" aria-label="Tutorial sin audio de instalación de Entregas360 en Android y iPhone">
+                <source src="videos/tutorial-instalar-app.mp4" type="video/mp4">
+                <a href="videos/tutorial-instalar-app.mp4">Abrir video tutorial</a>.
+            </video>
         </section>
 
         <section class="servicios">
