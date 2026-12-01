@@ -1,5 +1,5 @@
 /* Entregas360 PWA: solo recursos estáticos propios. */
-const CACHE = 'e360-pwa-static-v1';
+const CACHE = 'e360-pwa-static-v2';
 const SCOPE = self.registration.scope;
 const FILES = [
   "./",
@@ -25,8 +25,11 @@ const FILES = [
   "images/producto-4.jpg",
   "images/producto-5.jpg",
   "images/producto-6.jpg",
+  "icono.png",
+  "icono.png?v=2",
   "index.html",
   "manifest.json",
+  "manifest.json?v=2",
   "pages/business.html",
   "pages/direcciones.html",
   "pages/express.html",
@@ -39,7 +42,10 @@ const FILES = [
   "pages/registro.html",
   "pages/seguridad.html",
   "pwa.css",
-  "pwa.css?v=1",
+  "pwa.css?v=2",
+  "videos/portada-1.jpg",
+  "videos/portada-2.jpg",
+  "icons/apple-touch-icon.png?v=2",
   "pwa.js",
   "pwa.js?v=1",
   "sesion.js",
@@ -55,7 +61,7 @@ self.addEventListener('activate', event => {
 });
 self.addEventListener('fetch', event => {
   const req=event.request, u=new URL(req.url);
-  if(req.method!=='GET'||u.origin!==self.location.origin||!allowed.has(u.pathname))return;
+  if(req.headers.has('range')||req.method!=='GET'||u.origin!==self.location.origin||!allowed.has(u.pathname))return;
   event.respondWith((async()=>{
     const cache=await caches.open(CACHE);
     try {

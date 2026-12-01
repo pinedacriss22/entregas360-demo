@@ -37,7 +37,7 @@ async function cargarDirecciones() {
                 titulo: 'Inicia sesi\u00f3n',
                 mensaje: 'Debes iniciar sesi\u00f3n para administrar tus direcciones.',
                 boton: 'Iniciar sesi\u00f3n',
-                redireccion: '/entregas360-demo/pages/login.html'
+                redireccion: 'login.html'
             });
 
             return;
@@ -294,7 +294,7 @@ document.getElementById('btn-cancelar-direccion')
                 titulo: 'Sesi\u00f3n expirada',
                 mensaje: 'Debes iniciar sesi\u00f3n nuevamente.',
                 boton: 'Iniciar sesi\u00f3n',
-                redireccion: '/entregas360-demo/pages/login.html'
+                redireccion: 'login.html'
             });
 
             return;
@@ -549,7 +549,7 @@ async function eliminarDireccion(id) {
                 titulo: 'Sesi\u00f3n expirada',
                 mensaje: 'Debes iniciar sesi\u00f3n nuevamente.',
                 boton: 'Iniciar sesi\u00f3n',
-                redireccion: '/entregas360-demo/pages/login.html'
+                redireccion: 'login.html'
             });
 
             return;
@@ -612,7 +612,7 @@ async function establecerDireccionPrincipal(id) {
                 titulo: 'Sesi\u00f3n expirada',
                 mensaje: 'Debes iniciar sesi\u00f3n nuevamente.',
                 boton: 'Iniciar sesi\u00f3n',
-                redireccion: '/entregas360-demo/pages/login.html'
+                redireccion: 'login.html'
             });
 
             return;

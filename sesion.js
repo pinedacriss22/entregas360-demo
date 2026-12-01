@@ -1,3 +1,4 @@
+const e360SessionRoot = new URL('.', document.currentScript.src);
 async function verificarSesion() {
     try {
         const respuesta = await fetch('/api/sesion', {
@@ -101,12 +102,12 @@ async function verificarSesion() {
                     margin:10px 0;
                 ">
 
-                <a href="/entregas360-demo/pages/perfil.html"
+                <a href="${new URL('pages/perfil.html', e360SessionRoot).href}"
                     style="display:block;padding:12px 0;">
                     Mi perfil
                 </a>
 
-                <a href="/entregas360-demo/pages/rastreo.html"
+                <a href="${new URL('pages/rastreo.html', e360SessionRoot).href}"
                     style="display:block;padding:12px 0;">
                     Mis pedidos
                 </a>
@@ -209,22 +210,17 @@ async function cerrarSesion() {
             titulo: 'Sesi\u00f3n cerrada correctamente',
             mensaje: 'Gracias por utilizar Entregas360. Esperamos verte pronto.',
             boton: 'Aceptar',
-            redireccion: '/entregas360-demo/index.html'
+            redireccion: new URL('index.html', e360SessionRoot).href
         });
 
     } catch (error) {
 
         console.error('Error al mostrar alerta:', error);
 
-        window.location.href = '/entregas360-demo/index.html';
+        window.location.href = new URL('index.html', e360SessionRoot).href;
 
     }
 }
-
-document.addEventListener(
-    'DOMContentLoaded',
-    verificarSesion
-);
 
 document.addEventListener(
     'DOMContentLoaded',
